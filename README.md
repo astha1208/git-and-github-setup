@@ -25,4 +25,4 @@ git add.
 git commit -m "give a msg"<br>
 git push origin main (main --> branch name{check your working branch first and after that write the branch name})<br>
 18. repeat the cycle<br>
-edit files --> git 
+edit files --> git add . --> git commit -m "give a msg" --> git push origin main --> edit files
